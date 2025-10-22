@@ -1,0 +1,43 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# Virtual environment
+venv/
+.env/
+
+# =====================
+# DVC
+# =====================
+.dvc/
+.dvc/cache/
+.dvc/tmp/
+data/*.csv
+!data/*.dvc
+
+# =====================
+# MLflow
+# =====================
+mlruns/
+
+# =====================
+# IDE / OS files
+# =====================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =====================
+# Other
+# =====================
+*.egg-info/
+dist/
+build/
+*.egg
