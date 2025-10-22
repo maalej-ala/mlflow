@@ -1,0 +1,6 @@
+scikit-learn==1.5.1  # For TF-IDF (TfidfVectorizer) and SVM (LinearSVC)
+mlflow==2.16.0  # For experiment tracking and logging metrics
+pandas==2.2.2  # For loading and handling the dataset CSV
+numpy==2.1.1  # For numerical operations
+dvc==3.55.2  # For data version control and pipelines
+joblib==1.4.2
